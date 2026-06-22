@@ -33,9 +33,9 @@ export interface AppConfig {
 }
 
 export const APP_CONFIG_DEFAULTS: AppConfig = {
-  companyName: 'RGUKT',
-  pageTitle: 'RGUKT Career Support Agent',
-  pageDescription: 'RGUKT Career Support Agent',
+  companyName: 'RGUKT Ongole',
+  pageTitle: 'RGUKT Career Support Advisor',
+  pageDescription: 'Your personal AI advisor for career guidance, placements, and academic success at RGUKT.',
 
   supportsChatInput: true,
   supportsVideoInput: true,
@@ -43,12 +43,12 @@ export const APP_CONFIG_DEFAULTS: AppConfig = {
   isPreConnectBufferEnabled: true,
 
   logo: '/rgukt.png',
-  accent: '#002cf2',
+  accent: '#1e40af',
   logoDark: '/rgukt.png',
-  accentDark: '#1fd5f9',
+  accentDark: '#3b82f6',
   startButtonText: 'Start call',
 
   // for LiveKit Cloud Sandbox
   sandboxId: undefined,
-  agentName: undefined,
+  agentName: 'rgukt-career-agent',
 };
